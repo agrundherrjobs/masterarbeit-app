@@ -99,7 +99,7 @@ final class Kern {
         kanaele(c);
         Intent i = new Intent(c, MainActivity.class).putExtra("ziel", m.ziel).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         PendingIntent pi = PendingIntent.getActivity(c, nr, i, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
-        c.getSystemService(NotificationManager.class).notify(nr, new Notification.Builder(c, kanal).setSmallIcon(R.drawable.ic_note).setColor(0xffa01f56)
+        c.getSystemService(NotificationManager.class).notify(nr, new Notification.Builder(c, kanal).setSmallIcon(R.drawable.ic_note).setColor(0xff4a5194)
             .setContentTitle(m.titel).setContentText(m.text.split("\n")[0]).setStyle(new Notification.BigTextStyle().bigText(m.text)).setContentIntent(pi).setAutoCancel(true).build());
     }
 
