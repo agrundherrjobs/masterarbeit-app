@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/agrundherrjobs/masterarbeit-app/main/liste.json

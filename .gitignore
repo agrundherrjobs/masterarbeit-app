@@ -1,0 +1,7 @@
+app/out/
+app/assets/index.html
+app/assets/liste.json
+app/assets/eigen.json
+*.jks
+*.pass
+*.apk
