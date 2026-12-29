@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <title>Masterarbeit-Radar</title>
-<meta name="claude:search" content="Handy-App für die Suche nach einer Masterarbeit. Sie zeigt die Auswahl des Tages, eine filterbare Übersicht aller Stellen nach Ort und den Stand der Bewerbungen mit Terminen. Stellen lassen sich merken, als beworben markieren, mit Notizen versehen und selbst hinzufügen. Ideen ohne Anzeige stehen getrennt von echten Anzeigen. Ruhige Listen, hell und dunkel. Auch: Jobtracker, Bewerbungstracker, job board.">
+<meta name="claude:search" content="Handy-App für die Suche nach einer Masterarbeit. Sie zeigt die Auswahl des Tages, eine filterbare Übersicht aller Stellen nach Ort und den Stand der Bewerbungen mit Terminen. Stellen lassen sich merken, als beworben markieren, mit Notizen versehen und selbst hinzufügen. Ideen ohne Anzeige stehen getrennt von echten Anzeigen. Ruhige Karten zum seitlichen Durchblättern, hell und dunkel. Auch: Jobtracker, Bewerbungstracker, job board.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f5f6fb,#121319);--card:light-dark(#fff,#1d1f29);--band:light-dark(#dfe2f4,#252941);--up:light-dark(#eceef7,#2a2d3b);--line:light-dark(#d9dceb,#363a4b);--ink:light-dark(#1a1c2b,#f1f2f8);--soft:light-dark(#5b5f78,#a9adc4);--acc:light-dark(#4a5194,#b4bbf5);--on:light-dark(#fff,#171a30);--ok:light-dark(#d9efe0,#1f3d2b);--okt:light-dark(#1d5a35,#a5e0b9);--am:light-dark(#fbe9c8,#443416);--amt:light-dark(#704a06,#f0cd8b)}
+:root{--f:Inter,system-ui,sans-serif;--fh:"Inter Tight",Inter,sans-serif;color-scheme:light dark;--bg:light-dark(#f5f6fb,#121319);--card:light-dark(#fff,#1d1f29);--band:light-dark(#dfe2f4,#252941);--up:light-dark(#eceef7,#2a2d3b);--line:light-dark(#d9dceb,#363a4b);--ink:light-dark(#1a1c2b,#f1f2f8);--soft:light-dark(#5b5f78,#a9adc4);--acc:light-dark(#4a5194,#b4bbf5);--on:light-dark(#fff,#171a30);--ok:light-dark(#d9efe0,#1f3d2b);--okt:light-dark(#1d5a35,#a5e0b9);--am:light-dark(#fbe9c8,#443416);--amt:light-dark(#704a06,#f0cd8b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
-main{max-width:680px;margin:auto;padding:0 max(20px,env(safe-area-inset-right)) calc(100px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--f);overflow-x:clip;-webkit-tap-highlight-color:transparent}
+main{max-width:680px;margin:auto;padding:0 max(20px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
 h1,h2,h3,p{margin:0}
-h1{font:600 22px/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.015em;text-wrap:balance}
-h2{font:600 20px/1.2 "Inter Tight",Inter,sans-serif;margin:36px 0 6px}
-h3{font:600 17px/1.35 Inter,sans-serif;overflow-wrap:anywhere}
-.band{background:var(--band);margin:0 -20px 14px;padding:max(14px,env(safe-area-inset-top)) 20px 14px;position:sticky;top:0;z-index:3}
+h1{font:600 22px/1.2 var(--fh);letter-spacing:-.015em;text-wrap:balance}
+h2{font:600 20px/1.2 var(--fh);margin:36px 0 6px}
+h3{font:600 17px/1.35 var(--f);overflow-wrap:anywhere}
+.band{background:var(--band);margin:0 -20px 14px;padding:max(14px,env(safe-area-inset-top)) 20px 14px;position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:6px;min-height:72px}.band>div{flex:1}
 @media(min-width:680px){.band{border-radius:0 0 18px 18px}}
-.band .days{margin-top:0;margin-bottom:0}.band .seg{margin-top:0}
+.band .days{margin:0 -20px 0 0;padding-left:3px}.band .seg{margin-top:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 16px;margin-top:10px}
 .sub{color:var(--soft);margin-top:6px;font-size:15px}
@@ -45,7 +45,7 @@ button{cursor:pointer;border:0;background:none;padding:0;text-align:left}
 .find label{margin:0}
 .term:last-child{border:0}
 .term{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
-.term time{font:600 20px/1 "Inter Tight",Inter,sans-serif;text-align:center}.term time small{display:block;font:500 13px/1.4 Inter,sans-serif;color:var(--soft)}
+.term time{font:600 20px/1 var(--fh);text-align:center}.term time small{display:block;font:500 13px/1.4 var(--f);color:var(--soft)}
 .term.late time{color:var(--acc)}
 .tick{width:44px;height:44px;display:grid;place-items:center}.tick::before{content:"";width:24px;height:24px;border-radius:50%;border:2px solid var(--soft)}
 .go{width:44px;height:44px;display:grid;place-items:center;color:var(--soft)}.go svg{width:20px;height:20px}
@@ -55,10 +55,13 @@ label{display:block;font-size:14px;color:var(--soft);margin-top:14px}label>*{mar
 .wrap{display:flex;flex-wrap:wrap;gap:8px}
 .main{display:flex;width:100%;min-height:50px;align-items:center;justify-content:center;border-radius:12px;background:var(--acc);color:var(--on);font-weight:600;text-decoration:none;margin-top:20px;padding:8px 16px;text-align:center}
 .quiet{min-height:44px;color:var(--acc);font-weight:500}
-nav{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
-nav div{max-width:680px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr)}
-nav a{min-height:60px;display:grid;place-content:center;justify-items:center;gap:2px;color:var(--soft);text-decoration:none;font-size:13px;font-weight:500}
-nav a[aria-current]{color:var(--acc)}
+nav{position:fixed;inset:0 auto 0 0;width:min(272px,80vw);background:var(--card);padding:max(18px,env(safe-area-inset-top)) 12px 12px max(12px,env(safe-area-inset-left));z-index:7;transform:translateX(-102%);visibility:hidden;transition:transform .2s ease,visibility .2s;border-radius:0 18px 18px 0}
+nav a{display:flex;align-items:center;gap:14px;min-height:50px;padding:0 14px;border-radius:12px;color:var(--ink);text-decoration:none;font-weight:500;margin-bottom:4px}
+nav a[aria-current]{background:var(--band);color:var(--acc)}
+#scrim{position:fixed;inset:0;background:#0007;z-index:6;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.menu nav{transform:none;visibility:visible;box-shadow:4px 0 24px #0003}.menu #scrim{opacity:1;visibility:visible}
+@media(prefers-reduced-motion:reduce){nav,#scrim{transition:none}}
+.mb{flex:none;width:44px;height:44px;display:grid;place-items:center;color:var(--soft);margin-left:-12px}.mb svg{width:20px;height:20px}
 svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 dialog{border:0;padding:0;color:var(--ink);background:var(--card);width:100%;max-width:680px;max-height:92dvh;margin:auto auto 0;border-radius:20px 20px 0 0;overflow:auto;overscroll-behavior:contain}
 dialog::backdrop{background:#0008}
@@ -68,26 +71,40 @@ dialog::backdrop{background:#0008}
 .in h2{margin:0 0 8px;font-size:25px;overflow-wrap:anywhere}
 dl{margin:14px 0 0}dt{font-size:14px;color:var(--soft);margin-top:13px}dd{margin:1px 0 0;overflow-wrap:anywhere}
 .hint{background:var(--up);border-radius:12px;padding:12px 14px;font-size:15px;margin-top:14px}
-#toast{position:fixed;left:16px;right:16px;bottom:calc(74px + env(safe-area-inset-bottom));max-width:480px;margin:auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:4px 6px 4px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:52px;z-index:9;font-size:15px}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));max-width:480px;margin:auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:4px 6px 4px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:52px;z-index:9;font-size:15px}
 dialog #toast{bottom:auto;top:max(14px,env(safe-area-inset-top))}
 #toast button{min-height:44px;padding:0 12px;font-weight:600;text-decoration:underline}
 .empty{background:var(--card);border-radius:14px;padding:18px;margin-top:16px}
 #net{color:var(--acc);font-size:15px;padding:14px 0}
+nav{overflow-y:auto}
+/* Ruhige Karten: Farben von Ruhig, eine Stelle auf einmal */
+
+.grp{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:10px 20px 14px;scrollbar-width:none;scroll-padding-inline:20px;overscroll-behavior-x:contain}
+.grp .it{flex:0 0 92%;margin:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;border-radius:20px;padding:4px 20px}.grp .it:only-child{flex-basis:100%}
+.grp .row{flex:1;align-content:start;grid-template-columns:minmax(0,1fr)}.grp .row>svg{display:none}
+.grp h3{font:600 23px/1.22 var(--fh);letter-spacing:-.015em;text-wrap:balance;margin-bottom:4px}
+.grp .row .tags{margin-top:10px}.grp .row .task{margin-top:14px;font-size:16px}
+.mehr{display:block;margin-top:14px;font-size:14px;color:var(--soft)}.mehr span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;font-size:16px;color:var(--ink)}
+.grp .act{display:grid;grid-template-columns:1fr 1fr;margin:0 0 16px}.grp .act button{min-height:48px;text-align:center;padding:0 6px;border-radius:12px}
+.zahl{display:block;color:var(--soft);font:500 15px/1.4 var(--f);letter-spacing:0}h2 .zahl{margin-left:auto}
+.ort{display:flex;flex-direction:column;min-height:calc(100svh - 72px);scroll-snap-align:start;padding-top:16px}.ort:first-child{min-height:calc(100svh - 176px);scroll-snap-align:none}.find{scroll-snap-align:start;scroll-margin-top:28px}body>#toast{bottom:auto;top:calc(66px + max(14px,env(safe-area-inset-top)))}
+#add{scroll-snap-align:end;scroll-margin-bottom:40px}.ort h2{display:flex;align-items:baseline;margin:0}.ort .grp,.tag1 .grp{flex:1}
+.tag1{display:flex;flex-direction:column;min-height:calc(100svh - 100px)}
+html:has(#v-stellen:not([hidden])){scroll-snap-type:y proximity;scroll-padding-top:max(72px,calc(58px + env(safe-area-inset-top)))}
 </style></head><body>
 <main>
 <p id="net" role="status" hidden></p>
-<section id="v-heute"><div class="band"><h1 class="sr">Auswahl nach Tagen</h1><div class="days" id="hd"></div></div><p class="sub" id="hs">Stellen werden geladen …</p><div id="hc"></div></section>
-<section id="v-stellen" hidden><div class="band"><h1 class="sr">Alle Stellen</h1><div class="seg" id="sg"></div></div><p class="sub" id="si"></p>
-<div class="find"><label for="q">Suchen<input id="q" type="search" placeholder="Firma, Thema, Ort" autocomplete="off"></label><label for="fs">Status<select id="fs"></select></label></div>
-<div class="days" id="sb"></div>
+<section id="v-heute"><div class="band"><button class="mb" aria-label="Menü öffnen" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h10"/></svg></button><h1 class="sr">Auswahl nach Tagen</h1><div class="days" id="hd"></div></div><p class="sub" id="hs">Stellen werden geladen …</p><div id="hc"></div></section>
+<section id="v-stellen" hidden><div class="band"><button class="mb" aria-label="Menü öffnen" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h10"/></svg></button><h1 class="sr">Alle Stellen</h1><div class="seg" id="sg"></div></div><div class="find"><label for="q">Suchen<input id="q" type="search" placeholder="Firma, Thema, Ort" autocomplete="off"></label><label for="fs">Status<select id="fs"></select></label></div>
 <div id="sl"></div>
 <button class="quiet" id="add" style="margin-top:14px">Eigene Stelle hinzufügen</button></section>
-<section id="v-bewerbungen" hidden><div class="band"><h1>Bewerbungen</h1></div><p class="sub" id="bs"></p><div id="bl"></div><h2>Termine</h2><div class="card" id="bt"></div><div id="app" hidden><h2>Benachrichtigungen</h2><div class="card" style="padding-block:10px 16px"><p class="sub" id="pn"></p><p class="sub" id="pf"></p><div class="wrap" style="margin-top:14px"><button class="chip" id="p1">Erlauben</button><button class="chip" id="p2">Test schicken</button><button class="chip" id="p3">Jetzt nach neuen Stellen sehen</button></div></div></div></section>
+<section id="v-bewerbungen" hidden><div class="band"><button class="mb" aria-label="Menü öffnen" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h10"/></svg></button><h1>Bewerbungen</h1></div><p class="sub" id="bs"></p><div id="bl"></div><h2>Termine</h2><div class="card" id="bt"></div><div id="app" hidden><h2>Benachrichtigungen</h2><div class="card" style="padding-block:10px 16px"><p class="sub" id="pn"></p><p class="sub" id="pf"></p><div class="wrap" style="margin-top:14px"><button class="chip" id="p1">Erlauben</button><button class="chip" id="p2">Test schicken</button><button class="chip" id="p3">Jetzt nach neuen Stellen sehen</button></div></div></div></section>
 </main>
-<nav aria-label="Bereiche"><div>
+<div id="scrim"></div>
+<nav id="nav" aria-label="Bereiche">
 <a href="#heute"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg>Heute</a>
 <a href="#stellen"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Alle Stellen</a>
-<a href="#bewerbungen"><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg>Bewerbungen</a></div></nav>
+<a href="#bewerbungen"><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg>Bewerbungen</a></nav>
 <dialog id="dj" aria-label="Stelle"><div class="in"><div class="x"><span id="jo"></span><button id="jx" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
 <h2 id="jt"></h2><div id="jb"></div><h2 style="font-size:21px;margin-top:26px">Dein Stand</h2><div class="wrap" id="js"></div>
 <label for="jd" id="jdl">Nachfragen am<input type="date" id="jd"></label>
@@ -105,7 +122,7 @@ const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=
 const ST={neu:'Neu',interessant:'Gemerkt',beworben:'Beworben',weg:'Nichts für mich'};
 const REG=['Regensburg','München','Hamburg','Remote','Woanders'];
 const D={stellen:{},status:{},tage:{},termine:{}},ok={};
-let db=null,day=null,reg='',fil='',art='anzeige',job=null,undo=null,tid=0,last='heute',q='',draft=null;
+let db=null,day=null,fil='',art='anzeige',job=null,undo=null,tid=0,last='heute',q='',draft=null;
 const berlin=()=>{const p={};for(const x of new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()))p[x.type]=x.value;return{d:`${p.year}-${p.month}-${p.day}`,m:p.hour*60+ +p.minute}};
 const dt=s=>{const a=String(s).split('-').map(Number);return new Date(a[0],a[1]-1,a[2])};
 const good=s=>/^\d{4}-\d\d-\d\d$/.test(s||'');
@@ -117,7 +134,7 @@ const off=j=>j.pruefung==='offline';
 const idee=j=>j.art==='initiativ';
 const flags=j=>[off(j)?'Vermutlich nicht mehr online':j.pruefung==='unbestaetigt'?'Nicht bestätigt, ob noch offen':'',...(Array.isArray(j.hinweise)?j.hinweise:[])].filter(Boolean);
 const tags=(j,best)=>[best?['Passt am besten','on']:0,st(j.id)!=='neu'?[ST[st(j.id)],st(j.id)==='beworben'?'ok':'on']:0,off(j)?['Vermutlich offline']:0,...(Array.isArray(j.hinweise)?j.hinweise:[]).map(h=>[String(h).split(/[:,]/)[0],'am'])].filter(Boolean);
-const row=(j,o={})=>{const t=tags(j,o.best);return `<div class="it"><button class="row" data-j="${esc(j.id)}"><h3>${idee(j)?esc(j.firma):esc(j.titel)}</h3><p>${idee(j)?'Themenidee: '+esc(j.titel):esc(j.firma)+', '+esc(j.ort||j.region)}</p>${idee(j)?`<p>${esc(j.ort||j.region)}</p>`:''}${o.task&&j.aufgabe?`<p class="task">${esc(j.aufgabe)}</p>`:''}${t.length?`<div class="tags">${t.map(x=>`<span class="tag${x[1]?' '+x[1]:''}">${esc(x[0])}</span>`).join('')}</div>`:''}<svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>${st(j.id)==='neu'?`<div class="act"><button data-k="interessant" data-i="${esc(j.id)}" aria-label="Merken: ${esc(j.titel)}">Merken</button><button data-k="weg" data-i="${esc(j.id)}" aria-label="Nichts für mich: ${esc(j.titel)}">Nichts für mich</button></div>`:''}</div>`};
+const row=(j,o={})=>{const t=tags(j,o.best);return `<div class="it"><button class="row" data-j="${esc(j.id)}"><h3>${idee(j)?esc(j.firma):esc(j.titel)}</h3><p>${idee(j)?'Themenidee: '+esc(j.titel):esc(j.firma)+', '+esc(j.ort||j.region)}</p>${idee(j)?`<p>${esc(j.ort||j.region)}</p>`:''}${o.task&&j.aufgabe?`<p class="task">${esc(String(j.aufgabe).replace(/^Idee: (.)/,(m,c)=>c.toUpperCase()))}</p>`:''}${o.task?[['Warum es passt',j.passt],['Haken',j.haken],['Gehalt',j.gehalt]].filter(x=>x[1]&&x[1]!=='nicht genannt').map(x=>`<p class="mehr">${x[0]}<span>${esc(x[1])}</span></p>`).join(''):''}${t.length?`<div class="tags">${t.map(x=>`<span class="tag${x[1]?' '+x[1]:''}">${esc(x[0])}</span>`).join('')}</div>`:''}<svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>${st(j.id)==='neu'?`<div class="act"><button data-k="interessant" data-i="${esc(j.id)}" aria-label="Merken: ${esc(j.titel)}">Merken</button><button data-k="weg" data-i="${esc(j.id)}" aria-label="Nichts für mich: ${esc(j.titel)}">Nichts für mich</button></div>`:''}</div>`};
 
 function terms(){
  const a=Object.entries(D.termine).filter(([,t])=>!t.erledigt&&good(t.datum)).map(([i,t])=>({d:t.datum,t:t.text,k:'t',i}));
@@ -125,7 +142,13 @@ function terms(){
  return a.sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:0)}
 function termHtml(a){const n=berlin().d;return a.map(t=>`<div class="term ${t.d<n?'late':''}"><time datetime="${esc(t.d)}">${fmt(t.d,{day:'numeric'})}<small>${fmt(t.d,{month:'short'})}</small></time><span>${esc(t.t)}${t.d<n?'<br><span class="warn">Überfällig</span>':t.d===n?'<br><span class="warn">Heute</span>':''}</span>${t.k==='t'?`<button class="tick" data-t="${esc(t.i)}" aria-label="Erledigt: ${esc(t.t)}"></button>`:`<button class="go" data-j="${esc(t.i)}" aria-label="${esc(t.t)}, Stelle öffnen"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>`}</div>`).join('')||'<p class="sub">Gerade steht nichts an.</p>'}
 
-function draw(){
+const zahl=n=>n>1?`<span class="zahl" data-n="${n}">1 von ${n}</span>`:'',ort=(x,y)=>`<div class="ort"><h2>${x}${zahl(y.length)}</h2><div class="grp">${y.map(j=>row(j,{task:1})).join('')}</div></div>`;
+const zaehl=e=>{const z=e.parentNode.querySelector('.zahl');if(z)z.textContent=`${e.scrollLeft+e.clientWidth>=e.scrollWidth-4&&e.scrollLeft>4?z.dataset.n:Math.min(z.dataset.n,1+Math.round(e.scrollLeft/(e.firstElementChild.offsetWidth+10)))} von ${z.dataset.n}`};
+addEventListener('scroll',e=>{if(e.target.classList?.contains('grp'))zaehl(e.target)},{capture:true,passive:true});
+const rolls=()=>[...document.querySelectorAll('#hc .grp,#sl .grp')];
+const oben=()=>{for(const e of rolls())e.scrollLeft=0};
+function draw(){const x=rolls().map(e=>e.scrollLeft);paint();rolls().forEach((e,i)=>{if(x[i])e.scrollLeft=x[i]})}
+function paint(){
  const L=list(),b=berlin(),days=Object.keys(D.tage).filter(good).sort().reverse();
  // Heute
  const cur=days.includes(day)?day:days[0],T=D.tage[cur],wd=dt(b.d).getDay();
@@ -135,7 +158,7 @@ function draw(){
   $('hs').textContent=!cur||cur===b.d||cur!==days[0]?'':wd%6===0?'Am Wochenende läuft keine Suche.':b.m<615?'Die Auswahl für heute kommt gegen 10 Uhr deutscher Zeit.':'Für heute ist noch nichts eingetragen.';
   $('hs').hidden=!$('hs').textContent;
   const an=js.filter(j=>!idee(j)),id=js.filter(idee);
-  $('hc').innerHTML=js.length?`<div>${an.map((j,i)=>row(j,{task:1,best:!i&&an.length>1})).join('')}</div>`+(id.length?`<h2>Idee ohne Anzeige</h2>${id.map(j=>row(j)).join('')}`:''):`<div class="empty">${esc(!cur?'Die Stellen erscheinen hier nach dem ersten Suchlauf.':T?.stellen?.length?'Alle Stellen von diesem Tag hast du aussortiert.':T?.text||'An diesem Tag war nichts Passendes dabei.')}</div>`;
+  $('hc').innerHTML=js.length?(an.length?`<div class="tag1">${zahl(an.length)}<div class="grp">${an.map((j,i)=>row(j,{task:1,best:!i&&an.length>1})).join('')}</div></div>`:'')+(id.length?`<h2>Idee ohne Anzeige</h2><div class="grp">${id.map(j=>row(j)).join('')}</div>`:''):`<div class="empty">${esc(!cur?'Die Stellen erscheinen hier nach dem ersten Suchlauf.':T?.stellen?.length?'Alle Stellen von diesem Tag hast du aussortiert.':T?.text||'An diesem Tag war nichts Passendes dabei.')}</div>`;
   {const x=$('hd').scrollLeft;$('hd').innerHTML=days.slice(0,14).map(d=>`<button class="chip" data-d="${d}" aria-pressed="${d===cur}">${d===b.d?'Heute':d===gest?'Gestern':short(d)}</button>`).join('');$('hd').scrollLeft=x}
  }
  $('bt').innerHTML=termHtml(terms());
@@ -143,11 +166,9 @@ function draw(){
  const w=q.toLowerCase().trim(),von=a=>L.filter(j=>idee(j)===(a==='idee')),
   passt=j=>(fil?st(j.id)===fil:st(j.id)!=='weg')&&(!w||[j.firma,j.titel,j.ort,j.thema,j.aufgabe].join(' ').toLowerCase().includes(w));
  $('sg').innerHTML=[['anzeige','Echte Anzeigen'],['idee','Ideen ohne Anzeige']].map(([k,v])=>`<button data-a="${k}" aria-pressed="${art===k}">${v}</button>`).join('');
- $('si').textContent=art==='idee'?'Hier ist nichts ausgeschrieben. Du müsstest dich initiativ melden, und die Themen sind nur Vorschläge.':'Diese Themen sind oder waren ausgeschrieben. Prüf vor einer Bewerbung, ob die Anzeige noch offen ist.';
- const G=von(art).filter(passt),F=G.filter(j=>!reg||j.region===reg).sort((x,y)=>(y.datum||'').localeCompare(x.datum||'')||String(x.firma).localeCompare(y.firma));
- $('sb').innerHTML=['',...REG].map(x=>`<button class="chip" data-r="${x}" aria-pressed="${reg===x}">${x||'Alle Orte'}<small>${G.filter(j=>!off(j)&&(!x||j.region===x)).length}</small></button>`).join('');
+ const G=von(art).filter(passt),F=G.sort((x,y)=>(y.datum||'').localeCompare(x.datum||'')||String(x.firma).localeCompare(y.firma));
  const on=F.filter(j=>!off(j)),weg=F.filter(off);
- $('sl').innerHTML=(REG.map(x=>{const y=on.filter(j=>j.region===x);return y.length?`<h2>${x}</h2>${y.map(j=>row(j)).join('')}`:''}).join('')+(weg.length?`<h2>Vermutlich nicht mehr online</h2>${weg.map(j=>row(j)).join('')}`:''))||(ok.stellen?'<div class="empty">Dazu gibt es gerade nichts. Wähle einen anderen Ort oder Status.</div>':'');
+ $('sl').innerHTML=(REG.map(x=>{const y=on.filter(j=>j.region===x);return y.length?ort(x,y):''}).join('')+(weg.length?ort('Vermutlich nicht mehr online',weg):''))||(ok.stellen?'<div class="empty">Dazu gibt es gerade nichts. Ändere die Suche oder den Status.</div>':'');
  // Bewerbungen
  const B=L.filter(j=>st(j.id)==='beworben'),run=B.length;
  $('bs').textContent=!B.length?'Sobald du eine Stelle auf „Beworben“ setzt, steht sie hier.':run===1?'Eine Bewerbung läuft.':`${run} Bewerbungen laufen.`;
@@ -158,7 +179,7 @@ function sheet(first){
  const j=D.stellen[job];if(!j)return;const s=D.status[job]||{};
  $('jo').textContent=j.firma||'';$('jt').textContent=j.titel||'';
  const f=[['Ort',j.ort||j.region],[idee(j)?'Themenidee':'Was du tun würdest',idee(j)?String(j.aufgabe||'').replace(/^Idee: (.)/,(m,c)=>c.toUpperCase()):j.aufgabe],['Warum es passt',j.passt],['Haken',j.haken],['Gehalt',j.gehalt],['Start',j.start],['Bitte beachten',flags(j).join(', ')],['Gefunden am',fmt(j.datum,{day:'numeric',month:'long',year:'numeric'})]].filter(x=>x[1]);
- const h=/^https:\/\//.test(j.link||'')?`<a class="main" target="_blank" rel="noopener" href="${esc(j.link)}">${j.art==='initiativ'?'Seite öffnen':'Anzeige öffnen'}</a>${j.linkHinweis?`<p class="sub" style="font-size:14px">${esc(j.linkHinweis)}</p>`:''}`:'';
+ const h=/^https:\/\//.test(j.link||'')?`<a class="main" target="_blank" rel="noopener" href="${esc(j.link)}">${j.art==='initiativ'?'Seite öffnen':'Anzeige öffnen'}</a>${idee(j)?'':'<p class="sub" style="font-size:14px">Prüf vor einer Bewerbung, ob die Anzeige noch offen ist.</p>'}${j.linkHinweis?`<p class="sub" style="font-size:14px">${esc(j.linkHinweis)}</p>`:''}`:'';
  const html=`${idee(j)?'<p class="hint">Keine ausgeschriebene Stelle. Du müsstest dich initiativ melden.</p>':''}<dl>${f.map(x=>`<dt>${x[0]}</dt><dd>${esc(x[1])}</dd>`).join('')}</dl>${h}`;
  if($('jb')._h!==html){$('jb').innerHTML=html;$('jb')._h=html}
  const cs=Object.entries(ST).map(([k,v])=>`<button class="chip" data-s="${k}" aria-pressed="${st(job)===k}">${v}</button>`).join('');
@@ -199,7 +220,19 @@ function route(){
  const h=location.hash.slice(1);
  if(h.startsWith('job-')){const id=h.slice(4);if(D.stellen[id]){if(job!==id){job=id;$('jm').textContent='';sheet(1)}if(!$('dj').open){$('dj').showModal();$('dj').scrollTop=0}}view(last);return}
  if($('dj').open)$('dj').close();
+ menu(h==='menu');if(h==='menu'){view(last);return}
  last=['stellen','bewerbungen'].includes(h)?h:'heute';view(last)}
+const isMenu=()=>document.body.classList.contains('menu'),btn=()=>document.querySelector('section:not([hidden]) .mb');
+function menu(on){if(on===isMenu())return;if(on)$('toast').hidden=true;document.body.classList.toggle('menu',on);document.querySelector('main').inert=on;for(const b of document.querySelectorAll('.mb'))b.setAttribute('aria-expanded',on);
+ if(on)$('nav').querySelector('[aria-current]')?.focus({preventScroll:true});else btn()?.focus({preventScroll:true})}
+const zu=()=>{if(isMenu())location.replace('#'+last)};
+for(const b of document.querySelectorAll('.mb'))b.onclick=()=>location.hash='menu';
+$('scrim').onclick=zu;addEventListener('keydown',e=>{if(e.key==='Escape')zu()});
+$('nav').onclick=e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();location.replace(a.getAttribute('href'))};
+// Wischen: nach rechts öffnet, nach links schließt. Waagerecht scrollbare Leisten bleiben unberührt.
+let tx=null,ty=0;
+addEventListener('touchstart',e=>{tx=e.touches.length===1&&!document.querySelector('dialog[open]')&&!e.target.closest('.days,input,select')&&!e.target.closest('.grp')?e.touches[0].clientX:null;ty=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',e=>{if(tx===null)return;const x=e.changedTouches[0].clientX-tx,y=Math.abs(e.changedTouches[0].clientY-ty);if(Math.abs(x)>70&&y<45){if(x>0&&!isMenu())location.hash='menu';else if(x<0)zu()}tx=null},{passive:true});
 let shown='';
 function view(v){for(const x of['heute','stellen','bewerbungen']){$('v-'+x).hidden=x!==v;const a=document.querySelector(`nav a[href="#${x}"]`);x===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}if(shown!==v){shown=v;scrollTo(0,0)}}
 addEventListener('hashchange',route);
@@ -208,15 +241,14 @@ $('dj').addEventListener('close',()=>{note();job=null;document.body.append($('to
 $('jx').onclick=shut;$('dj').onclick=e=>{if(e.target===$('dj'))shut()};
 document.onclick=async e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;
  if(d.j)location.hash='job-'+d.j;
- else if(d.d){day=d.d;draw()}
- else if('r' in d){const x=$('sb').scrollLeft;reg=d.r;draw();$('sb').scrollLeft=x;$('sb').querySelector(`[data-r="${d.r}"]`).focus({preventScroll:true})}
- else if(d.a){art=d.a;reg='';draw();$('sg').querySelector(`[data-a="${d.a}"]`).focus()}
+ else if(d.d){day=d.d;draw();oben()}
+ else if(d.a){art=d.a;draw();oben();scrollTo(0,0);$('sg').querySelector(`[data-a="${d.a}"]`).focus()}
  else if(d.k)setSt(d.i,d.k);
  else if(d.s&&job)setSt(job,d.s);
  else if(d.t){if(!ready('termine'))return;const go=v=>write(()=>db.doc('termine/'+d.t).update({erledigt:v}));t.disabled=true;try{await go(true);toast('Erledigt',()=>go(false).catch(()=>toast(FAIL)))}catch{t.disabled=false;toast(FAIL)}}};
 $('fs').innerHTML='<option value="">Alle</option>'+Object.entries(ST).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
-$('fs').onchange=()=>{fil=$('fs').value;draw()};
-$('q').oninput=()=>{q=$('q').value;draw()};
+$('fs').onchange=()=>{fil=$('fs').value;draw();oben()};
+$('q').oninput=()=>{q=$('q').value;draw();oben()};
 $('add').onclick=()=>{$('ae').textContent='';$('da').showModal()};$('ax').onclick=()=>$('da').close();$('da').addEventListener('close',()=>document.body.append($('toast')));
 $('af').onsubmit=async e=>{e.preventDefault();if(!db||!ok.stellen){$('ae').textContent='Noch nicht verbunden. Versuch es gleich noch einmal.';return}
  $('as').disabled=true;$('ae').textContent='';const r=$('a3').value,id='selbst-'+Date.now().toString(36);
@@ -225,7 +257,7 @@ $('af').onsubmit=async e=>{e.preventDefault();if(!db||!ok.stellen){$('ae').textC
  catch{$('ae').textContent=FAIL}$('as').disabled=false};
 
 function start(s){
- if(s){reg=REG.includes(s.reg)?s.reg:'';fil=$('fs').value=ST[s.fil]?s.fil:'';art=s.art==='idee'?'idee':'anzeige';q=$('q').value=s.q||'';day=s.day||null;draft=s.draft||null;for(const[i,v]of Object.entries(s.a||{}))if($(i))$(i).value=v;if(s.open)$('da').showModal()}
+ if(s){fil=$('fs').value=ST[s.fil]?s.fil:'';art=s.art==='idee'?'idee':'anzeige';q=$('q').value=s.q||'';day=s.day||null;draft=s.draft||null;for(const[i,v]of Object.entries(s.a||{}))if($(i))$(i).value=v;if(s.open)$('da').showModal()}
  route();draw();boot()}
 async function boot(){
  const say=t=>{$('net').textContent=t;$('net').hidden=!t};
@@ -260,7 +292,7 @@ function appInfo(){
  $('pf').textContent=!i.feed?'Neue Stellen kommen, sobald die Liste im Netz angeschlossen ist. Termine funktionieren schon.':i.error?'Die Stellenliste war zuletzt nicht erreichbar. Die App versucht es von selbst wieder.':i.last?'Zuletzt nach Stellen gesehen: '+new Date(i.last).toLocaleString('de-DE',{weekday:'short',hour:'2-digit',minute:'2-digit'}):'Noch nicht nach Stellen gesehen.'}
 $('p1').onclick=()=>Radar.allow();$('p2').onclick=()=>{Radar.test();toast('Die Testnachricht kommt in etwa 10 Sekunden. Sperr dein Handy ruhig.')};$('p3').onclick=()=>{$('pf').textContent='Sieht nach …';Radar.refresh()};
 const hot=window.claude?.hot;
-hot?.snapshot?.(()=>({reg,fil,art,q,day,draft,open:$('da').open,a:Object.fromEntries(['a1','a2','a3','a4'].map(i=>[i,$(i).value]))}));
+hot?.snapshot?.(()=>({fil,art,q,day,draft,open:$('da').open,a:Object.fromEntries(['a1','a2','a3','a4'].map(i=>[i,$(i).value]))}));
 hot?.ready?hot.ready(start):start(hot?.data);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)note();else draw()});
 }
