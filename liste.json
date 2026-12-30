@@ -14,6 +14,27 @@
    "datum": "2026-12-26",
    "quelle": "initiativliste"
   },
+  "airbus-explainability": {
+   "firma": "Airbus",
+   "titel": "Explainability in Global Logistics",
+   "ort": "Hamburg-Finkenwerder",
+   "region": "Hamburg",
+   "art": "anzeige",
+   "thema": "Luftfahrt und Logistik",
+   "aufgabe": "Ein Planungssystem für die weltweite Logistik so erweitern, dass es seine Entscheidungen erklären kann, mit Prototyp und Auswertung.",
+   "passt": "Hamburg, Start flexibel im Jahr 2027, 6 bis 9 Monate und 35 Stunden pro Woche. Auch mobiles Arbeiten ist nach Absprache möglich.",
+   "haken": "Logik und Optimierung statt klassisches Machine Learning.",
+   "gehalt": "nicht genannt",
+   "start": "2027",
+   "link": "https://to.indeed.com/aaxbhmcfkvzw",
+   "linkHinweis": "Link führt zu Indeed, die Anzeige bei Airbus selbst war nicht auffindbar.",
+   "pruefung": "unbestaetigt",
+   "hinweise": [
+    "Militärbezug: Airbus baut auch Militärflugzeuge, die Stelle ist im zivilen Werk"
+   ],
+   "datum": "2026-12-30",
+   "quelle": "taeglich"
+  },
   "aumovio": {
    "firma": "Aumovio",
    "titel": "AI Vision und Fehlererkennung",
@@ -385,6 +406,24 @@
    "datum": "2026-12-26",
    "quelle": "uebersicht"
   },
+  "klangio-mandoline": {
+   "firma": "Klangio",
+   "titel": "KI schreibt Mandolinen-Noten mit",
+   "ort": "Karlsruhe",
+   "region": "Woanders",
+   "art": "anzeige",
+   "thema": "Musik",
+   "aufgabe": "Einen Datensatz aus Mandolinen-Aufnahmen aufbauen und damit ein Modell trainieren, das die gespielten Noten erkennt.",
+   "passt": "Die Firma macht genau das als Produkt und forscht selbst daran.",
+   "haken": "Karlsruhe, und Homeoffice wird nicht erwähnt.",
+   "gehalt": "nicht genannt",
+   "start": "sofort möglich",
+   "link": "https://freehire.me/jobs/alignment-and-training-for-mandolin-transcription-klangio-gmbh-txkbtwof",
+   "linkHinweis": "Link führt zu einem Jobportal, die Anzeige bei Klangio selbst war nicht auffindbar.",
+   "pruefung": "unbestaetigt",
+   "datum": "2026-12-30",
+   "quelle": "taeglich"
+  },
   "krones": {
    "firma": "Krones",
    "titel": "Kameras und KI in Abfüllanlagen",
@@ -710,6 +749,13 @@
     "mtu-machine-learning"
    ],
    "text": "Eine neue Stelle. Die FfE-Stelle war vermutlich schon offline."
+  },
+  "2026-12-30": {
+   "stellen": [
+    "airbus-explainability",
+    "klangio-mandoline"
+   ],
+   "text": "Zwei neue Stellen, beide mit deutlichem Haken."
   }
  }
 }
