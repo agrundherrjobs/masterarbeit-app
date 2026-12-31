@@ -109,6 +109,26 @@
    "datum": "2026-12-26",
    "quelle": "initiativliste"
   },
+  "dallmeier-bildanalyse": {
+   "firma": "Dallmeier electronic",
+   "titel": "Bildanalyse und Künstliche Intelligenz",
+   "ort": "Regensburg, Homeoffice nach Absprache",
+   "region": "Regensburg",
+   "art": "anzeige",
+   "thema": "Bilder und Video",
+   "aufgabe": "Bilder und Videos mit Deep Learning auswerten. Das genaue Thema wird bei der Bewerbung abgestimmt.",
+   "passt": "Regensburg, Start zum Sommersemester 2027 und ein eigenes KI-Team, dessen Modelle auf echten Kameras laufen.",
+   "haken": "Es geht um Videoüberwachung, etwa für Städte, Flughäfen, Stadien und Casinos.",
+   "gehalt": "nicht genannt",
+   "start": "Sommersemester 2027",
+   "link": "https://www.dallmeier.com/de/ueber-uns/karriere/bachelor-/masterarbeit-bildanalyse-und-kuenstliche-intelligenz",
+   "pruefung": "offen",
+   "hinweise": [
+    "Überwachung: Auch die Polizei nutzt Kameras der Firma"
+   ],
+   "datum": "2026-12-31",
+   "quelle": "taeglich"
+  },
   "dfki-gebaerdensprache": {
    "firma": "DFKI",
    "titel": "Gebärdensprache besser erkennen",
@@ -644,6 +664,23 @@
    "datum": "2026-12-26",
    "quelle": "initiativliste"
   },
+  "tum-luftqualitaet": {
+   "firma": "TUM, Umweltsensorik",
+   "titel": "Luftqualität und Treibhausgase mit ML",
+   "ort": "München",
+   "region": "München",
+   "art": "anzeige",
+   "thema": "Klima und Umwelt",
+   "aufgabe": "Günstige Luftsensoren mit Machine Learning genauer machen oder Daten aus dem Münchner Messnetz für Treibhausgase auswerten.",
+   "passt": "München, Klima und echte Sensordaten.",
+   "haken": "Die Themenliste hat kein Datum. Ob die Themen noch frei sind, muss man beim Lehrstuhl erfragen.",
+   "gehalt": "nicht genannt",
+   "start": "nicht genannt",
+   "link": "https://www.ee.cit.tum.de/esm/studentische-arbeiten/bachelors-masters-thesis/",
+   "pruefung": "unbestaetigt",
+   "datum": "2026-12-31",
+   "quelle": "taeglich"
+  },
   "tum-sport": {
    "firma": "TUM, Sportinformatik",
    "titel": "Positionsdaten im Fußball auswerten",
@@ -756,6 +793,13 @@
     "klangio-mandoline"
    ],
    "text": "Zwei neue Stellen, beide mit deutlichem Haken."
+  },
+  "2026-12-31": {
+   "stellen": [
+    "dallmeier-bildanalyse",
+    "tum-luftqualitaet"
+   ],
+   "text": "Zwei neue Stellen, eine davon direkt in Regensburg."
   }
  }
 }
