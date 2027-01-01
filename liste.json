@@ -631,6 +631,24 @@
    "datum": "2026-12-26",
    "quelle": "uebersicht"
   },
+  "tuhh-seefunk": {
+   "firma": "TU Hamburg, Maritime Logistik",
+   "titel": "KI versteht Funksprüche auf See",
+   "ort": "Hamburg",
+   "region": "Hamburg",
+   "art": "anzeige",
+   "thema": "Sprache und Schifffahrt",
+   "aufgabe": "Entweder die Spracherkennung für Schiffsfunk schneller machen oder erkennen, welches Schiff mit einem Funkspruch gemeint ist.",
+   "passt": "Hamburg, echte Anwendung und laut Seite sofort verfügbar.",
+   "haken": "Es geht um Sprache statt Bilder, und Grundwissen in maritimer Logistik ist gewünscht. Ob Externe mitmachen können, steht nicht dabei.",
+   "gehalt": "nicht genannt",
+   "start": "ab sofort",
+   "link": "https://www.tuhh.de/mls/en/teaching/theses",
+   "linkHinweis": "Link führt zur Themenliste, die Themen sind vom 25.11.2026.",
+   "pruefung": "unbestaetigt",
+   "datum": "2027-01-01",
+   "quelle": "taeglich"
+  },
   "tum-compai": {
    "firma": "TUM, CompAI-Lab",
    "titel": "4D-Herz-MRT mit selbstüberwachtem Lernen",
@@ -724,6 +742,24 @@
    "datum": "2026-12-26",
    "quelle": "uebersicht"
   },
+  "uhh-roentgen": {
+   "firma": "Uni Hamburg, House of Computing and Data Science",
+   "titel": "Tuberkulose auf Röntgenbildern erkennen",
+   "ort": "Hamburg",
+   "region": "Hamburg",
+   "art": "anzeige",
+   "thema": "Medizin",
+   "aufgabe": "Bestehende Modelle mit über 300.000 Datenpunkten nachtrainieren, mit Fachleuten auswerten und ihre Entscheidungen erklärbar machen.",
+   "passt": "Hamburg, Medizin und Bilder. Das Projekt soll äthiopischen Hausangestellten im Nahen Osten helfen.",
+   "haken": "Ob Studierende anderer Hochschulen mitmachen können, steht nicht dabei. Das muss man erfragen.",
+   "gehalt": "nicht genannt",
+   "start": "nicht genannt",
+   "link": "https://www.hcds.uni-hamburg.de/teaching/theses.html",
+   "linkHinweis": "Link führt zur Themenliste, das Thema heißt dort Chest X-Ray Analysis.",
+   "pruefung": "unbestaetigt",
+   "datum": "2027-01-01",
+   "quelle": "taeglich"
+  },
   "uke-baiome": {
    "firma": "Uniklinik Eppendorf, bAIome",
    "titel": "KI auf medizinischen Bildern",
@@ -800,6 +836,13 @@
     "tum-luftqualitaet"
    ],
    "text": "Zwei neue Stellen, eine davon direkt in Regensburg."
+  },
+  "2027-01-01": {
+   "stellen": [
+    "uhh-roentgen",
+    "tuhh-seefunk"
+   ],
+   "text": "Zwei neue Themen an Hamburger Unis."
   }
  }
 }
